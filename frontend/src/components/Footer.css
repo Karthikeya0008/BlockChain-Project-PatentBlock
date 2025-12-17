@@ -1,0 +1,9 @@
+/* Footer.css */
+.footer {
+  background: linear-gradient(90deg, #4a00e0, #41116b);
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  font-family: "Poppins", sans-serif;
+  font-size: 0.9rem;
+}

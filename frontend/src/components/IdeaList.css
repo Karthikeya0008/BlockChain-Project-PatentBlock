@@ -1,0 +1,54 @@
+.idea-list {
+  max-width: 800px;
+  margin: 2rem auto;
+  padding: 1rem;
+  text-align: left;
+}
+
+.idea-list h2 {
+  color: #0d47a1; /* Deep blue heading */
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.idea-card {
+  background-color: #ffffff; /* White card background */
+  border: 1px solid #d0e2ff; /* Light blue border */
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 4px 12px rgba(25, 118, 210, 0.1); /* Soft blue shadow */
+  transition: all 0.3s ease;
+}
+
+.idea-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 6px 18px rgba(25, 118, 210, 0.2); /* Stronger blue glow */
+}
+
+.idea-card h3 {
+  color: #1565c0; /* Medium blue title */
+  margin-bottom: 0.5rem;
+}
+
+.idea-card p {
+  margin: 0.3rem 0;
+  color: #0d47a1; /* Dark blue text for readability */
+  line-height: 1.5;
+}
+
+.timestamp {
+  display: block;
+  text-align: right;
+  font-size: 0.8rem;
+  color: #5c6bc0; /* Soft steel blue timestamp */
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+.no-ideas {
+  text-align: center;
+  color: #90a4ae; /* Muted grey-blue */
+  margin-top: 2rem;
+  font-size: 1rem;
+}
